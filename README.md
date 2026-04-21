@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi 👋, I'm Manish Kumar
 
-<!--
-**manish-kr015/manish-kr015** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Petroleum Engineering @ IIPE  
+💻 Machine Learning Enthusiast | Python Developer  
+🏭 ONGC ML Intern  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🔍 Interested in ML applications in Oil & Gas
+- 📊 Worked on pipeline condition classification using ML
+- 🧠 Exploring PINNs for Enhanced Oil Recovery (EOR)
+- 💡 Strong in Python, DSA, and problem-solving
+
+---
+
+## 🛠️ Skills
+- Python, NumPy, Pandas
+- Scikit-learn, OpenCV, PyTorch
+- Machine Learning, Data Analysis
+- SQL, Git, Streamlit
+
+---
+
+## 📌 Projects
+
+### 🔹 Pipeline Condition Classifier
+ML model to classify pipeline health using ILI data  
+👉 (Repo link here)
+
+### 🔹 Oil Saturation Analysis (OpenCV)
+Image processing project for reservoir analysis  
+👉 (Repo link here)
+
+### 🔹 Chemical EOR using PINNs
+Physics-Informed Neural Networks for fluid flow modeling  
+👉 (Repo link here)
+
+---
+
+## 📫 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/manish-kumar-4a4a893b6/
+- LeetCode: https://leetcode.com/u/_manish015/
+
+---
+
+⭐ *Always learning and building real-world ML solutions*
