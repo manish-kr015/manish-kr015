@@ -1,7 +1,7 @@
 # Hi 👋, I'm Manish Kumar
 
 🎓 B.Tech Petroleum Engineering @ IIPE  
-💻 Machine Learning Enthusiast | Python Developer  
+💻 Machine Learning Enthusiast | Java, Python | Web Developer
 🏭 ONGC ML Intern  
 
 ---
@@ -10,15 +10,16 @@
 - 🔍 Interested in ML applications in Oil & Gas
 - 📊 Worked on pipeline condition classification using ML
 - 🧠 Exploring PINNs for Enhanced Oil Recovery (EOR)
-- 💡 Strong in Python, DSA, and problem-solving
+- 💡 Strong in Java, Python, DSA, and problem-solving
 
 ---
 
 ## 🛠️ Skills
-- Python, NumPy, Pandas
+- Java, Python, OOP, SQL
+- NumPy, Pandas, EDA
 - Scikit-learn, OpenCV, PyTorch
-- Machine Learning, Data Analysis
-- SQL, Git, Streamlit
+- Machine Learning, Data Science
+- Git, Streamlit
 
 ---
 
