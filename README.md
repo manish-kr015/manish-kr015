@@ -35,7 +35,7 @@ Image processing project for reservoir analysis
 
 ### 🔹 Chemical EOR using PINNs
 Physics-Informed Neural Networks for fluid flow modeling  
-👉 (Repo link here)
+👉 https://github.com/manish-kr015/PINN-Chemical-EOR-Transport
 
 ---
 
